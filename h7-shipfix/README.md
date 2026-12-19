@@ -7,7 +7,8 @@ off a ship onto land.
 ## How to use
 
 1. Put `H7ShipFix.bat` and `H7ShipFix.ps1` in the same folder (anywhere).
-2. Double-click `H7ShipFix.bat`.
+2. Double-click `H7ShipFix.bat` and accept the Windows administrator (UAC) prompt. The tool
+   needs it when the game itself runs as administrator; otherwise it fails with "Access denied".
 3. Start the game as usual (the order of steps 2 and 3 does not matter).
 4. Wait for the green "Fix applied" message, then load your save and play.
 
